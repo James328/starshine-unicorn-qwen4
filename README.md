@@ -1,6 +1,6 @@
 # Starshine Unicorn 🦄⭐
 
-> Built for my daughter to play. Experimental game built with LM Studio, VSCode + Cline. Local machine is a Mac Studio M2 Max w/ 64 GB memory, using the model Qwen3.8-27b for planning and Qwen3-coder-30b for vibing (both MLX & 8-bit).
+> Built for my daughter to play. Experimental game built with OpenCode (via OpenChamber). Local machine is an HP Z2 Tower G9 workstation (Intel Core i9-14900K, 128 GB RAM, Linux), running local Qwen models behind a LiteLLM router — "Local coder" for the heavy lifting, "Local fast" for quick tasks.
 
 ## Starshine Unicorn gameplay
 
