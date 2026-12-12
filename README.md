@@ -1,6 +1,6 @@
 # Starshine Unicorn 🦄⭐
 
-> Built for my daughter to play. Experimental game built with OpenCode (via OpenChamber). Local machine is an HP Z2 Tower G9 workstation (Intel Core i9-14900K, 128 GB RAM, Linux), running local Qwen models behind a LiteLLM router — "Local coder" for the heavy lifting, "Local fast" for quick tasks.
+> Built for my daughter to play. Experimental game built with OpenCode (via OpenChamber). Local machine is an HP Z2 Tower G9 workstation (Intel Core i9-14900K, 128 GB RAM, NVIDIA RTX A4500 Ada, Linux), running the local Qwen4-35B-A3B model (unsloth GGUF) behind a LiteLLM router — "Local coder" for the heavy lifting, "Local fast" for quick tasks.
 
 ## Starshine Unicorn gameplay
 
