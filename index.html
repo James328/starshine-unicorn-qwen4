@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Starshine Unicorn 🦄⭐</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div id="hud-left">
+        <div id="rainbow-tracker" title="Rainbows left to pop"></div>
+        <div id="star-counter">⭐ <span id="stars-shots">0</span> stars</div>
+      </div>
+      <div id="hud-right">
+        <div id="timer">0:00</div>
+        <div id="mute-indicator" title="Press M to toggle sound">🔊</div>
+      </div>
+    </div>
+
+    <!-- Start screen -->
+    <div id="start-screen" class="overlay">
+      <div class="overlay-card">
+        <div class="big-title">🦄 Starshine Unicorn ⭐</div>
+        <p class="subtitle">Fluffy rainbows are floating around the garden!<br>
+        Shoot stars from your horn to pop them all. 💖</p>
+        <div class="controls-help">
+          <span>🕹️ WASD / Arrows — move</span>
+          <span>🖱️ Mouse — look</span>
+          <span>⭐ Space / Click — shoot star</span>
+          <span>🎥 V — camera view</span>
+          <span>🔇 M — sound</span>
+          <span>🔄 R — restart</span>
+        </div>
+        <div id="level-chips" title="Choose a level"></div>
+        <button id="start-button" class="candy-button">▶ Let's play!</button>
+      </div>
+    </div>
+
+    <!-- Win screen -->
+    <div id="win-screen" class="overlay hidden">
+      <div class="overlay-card">
+        <div class="big-title">🌈 You did it! 🌈</div>
+        <p class="subtitle">All the rainbows are safe and sparkly!<br>
+        <span id="win-stats"></span></p>
+        <p id="win-best" class="hidden"></p>
+        <div class="button-row">
+          <button id="again-button" class="candy-button">🔄 Play again!</button>
+          <button id="next-button" class="candy-button hidden">Next level ▶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Touch controls (shown on touch devices) -->
+    <div id="touch-controls" class="hidden">
+      <div id="touch-left">
+        <div id="touch-stick-zone"><div id="touch-stick"></div></div>
+      </div>
+      <div id="touch-right">
+        <div id="touch-look-zone"></div>
+        <button id="touch-camera" aria-label="Switch camera view">🎥</button>
+        <button id="touch-shoot" aria-label="Shoot a star">⭐</button>
+      </div>
+    </div>
+
+    <div id="toast" class="hidden"></div>
+  </div>
+
+  <script src="js/sound.js"></script>
+  <script src="js/raycaster.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

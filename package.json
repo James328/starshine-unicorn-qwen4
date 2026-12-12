@@ -1,0 +1,13 @@
+{
+  "name": "starshine-unicorn",
+  "version": "1.0.0",
+  "description": "A cozy, cartoonish DOOM-style shooter where a unicorn shoots stars at rainbows!",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check js/main.js && node --check js/raycaster.js && node --check js/input.js && node --check js/sound.js && node --check server.js"
+  },
+  "keywords": ["game", "unicorn", "canvas", "raycaster"],
+  "license": "MIT"
+}
