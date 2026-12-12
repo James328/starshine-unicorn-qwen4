@@ -36,6 +36,17 @@ A cozy, cartoonish DOOM-style shooter where a unicorn shoots stars at rainbows!
 - **Rainbows**: Wobbling, fluffy rainbow enemies that move toward you
 - **Stars**: Glowing projectiles shot from your horn, with sparkle trails
 
+## 📸 Screenshots
+
+| | |
+|---|---|
+| ![Candy Garden](screenshots/level1-candy.png) | ![Third-person chase camera](screenshots/level1-thirdperson.png) |
+| **Candy Garden 🍬** — horn view | **Chase camera** — the unicorn from behind (V key) |
+| ![Cloud Meadow](screenshots/level2-cloud.png) | ![Lemon Drop Grove](screenshots/level3-lemon.png) |
+| **Cloud Meadow ☁️** | **Lemon Drop Grove 🍋** |
+| ![Twinkle Twilight](screenshots/level4-twilight.png) | ![Mid-stride](screenshots/level1-thirdperson-walk.png) |
+| **Twinkle Twilight 🌙** — dusk sky and starry walls | **Mid-stride** — legs and tail sway while walking |
+
 ## 🛠️ Technical Details
 
 This game is built with:
@@ -64,6 +75,7 @@ starshine-unicorn/
 │   └── sound.js        # Audio effects
 ├── server.js           # Tiny zero-dependency dev server
 ├── package.json        # npm start / dev / check
+├── screenshots/        # README screenshots
 └── README.md           # This file
 ```
 
